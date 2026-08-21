@@ -1,7 +1,3 @@
-//Name: Maisha Amade
-//Student number: 25901869
-//assignment: COS2611 Assessment 1
-
 #include <iostream>
 #include <queue>
 #include <stack>
